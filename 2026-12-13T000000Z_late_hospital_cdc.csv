@@ -1,0 +1,4 @@
+change_id,hospital_id,name,city,state,hospital_type,event_time,operation
+c2,500,CDC Hospital 500,Bengaluru,TN,General,2025-01-01 10:10:00,UPDATE
+c7,500,Late CDC Hospital 500,Bengaluru,TN,General,2025-01-01 10:15:00,UPDATE
+c3,500,CDC Hospital 500,Bengaluru,KA,General,2025-01-01 10:20:00,UPDATE
